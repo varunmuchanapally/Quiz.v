@@ -28,7 +28,7 @@ const UploadBox = ({ isDark }) => {
       formData.append('file', file)
       formData.append('num_questions', numQuestions)
 
-      const res = await fetch('http://localhost:8000/upload', {
+      const res = await fetch(`${import.meta.env.VITE_API_URL}/upload`, {
         method: 'POST',
         body: formData,
       })
